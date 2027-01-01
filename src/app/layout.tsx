@@ -76,6 +76,7 @@ export default function RootLayout({
 }>) {
   return (
     <html
+      id="top"
       lang="en"
       className={`${playfair.variable} ${lato.variable}`}
       data-scroll-behavior="smooth"

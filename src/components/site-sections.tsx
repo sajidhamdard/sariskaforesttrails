@@ -551,7 +551,7 @@ export function Footer() {
         </div>
         <div className="footer-bottom">
           <span>© 2027 Sariska Forest Trails. All Rights Reserved.</span>
-          <Link href="/">Back to top ↑</Link>
+          <a href="#top">Back to top ↑</a>
         </div>
       </div>
     </footer>
