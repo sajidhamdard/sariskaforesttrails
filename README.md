@@ -1,14 +1,16 @@
 # Sariska Forest Trails
 
-A static, single-page resort website built with Next.js App Router, React, TypeScript, Tailwind CSS and Lucide icons.
+A static resort website built with Next.js App Router, React, TypeScript, Tailwind CSS and Lucide icons. The site includes a home page and room detail pages.
 
 ## Local development
 
 ```bash
-npm install
+npm ci
 npm run optimize:images
 npm run dev
 ```
+
+Use Node.js 24 and open `http://localhost:3000/sariskaforesttrails/`.
 
 Original photographs remain untouched in `assets`. `src/data/assets.json` maps each source to its alt text and responsive output variants in `public/assets/optimized`. Run `npm run optimize:images` to recursively inventory source and public images, generate responsive WebP renditions and gallery thumbnails, and update the manifest. Optional AVIF renditions are generated only when they are meaningfully smaller by running `npm run optimize:images -- --avif`. The script writes the complete CSV inventory and size summary to `reports/`.
 
@@ -19,12 +21,19 @@ The generated source inventory and image-size comparison are in `reports/image-i
 ## Production build
 
 ```bash
-npm run optimize:images
+npm run optimize:images -- --avif
 npm run lint
 npm run typecheck
 npm run build
 ```
 
-The static website is generated in `out/`. Deploy the contents of that directory to a static host configured to serve `index.html` for the site root. The site does not require a Node.js server, backend, database or API.
+The static website is generated in `out/`, with URLs configured for the `/sariskaforesttrails` base path. It does not require a Node.js server, backend, database or API. The generated `out/` directory is not committed.
+
+## GitHub Pages deployment
+
+The deployment URL is https://sajidhamdard.github.io/sariskaforesttrails/.
+In the repository's **Settings > Pages**, set **Build and deployment > Source** to **GitHub Actions**. The deployment workflow installs dependencies, generates optimized images, runs checks, builds the static site and publishes only `out/`. It runs automatically after every push to `main`.
+
+To deploy manually, open the repository's **Actions** tab, select **Deploy to GitHub Pages**, choose **Run workflow**, select `main`, and confirm. If the `github-pages` environment has protection rules, satisfy any required approvals before deployment.
 
 The WhatsApp links are static enquiry links. Room details and availability are not simulated. Future booking and availability services can be connected through the existing presentation/data separation without changing the static Phase 1 behavior.

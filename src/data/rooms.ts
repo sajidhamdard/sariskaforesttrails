@@ -187,7 +187,7 @@ export function getRoomMetadata(room: Room): Metadata {
       type: "website",
       images: [
         {
-          url: heroPhoto.src,
+          url: `${SITE_URL}${heroPhoto.src}`,
           alt: heroPhoto.alt,
         },
       ],
@@ -196,7 +196,7 @@ export function getRoomMetadata(room: Room): Metadata {
       card: "summary_large_image",
       title,
       description: room.metaDescription,
-      images: [heroPhoto.src],
+      images: [`${SITE_URL}${heroPhoto.src}`],
     },
   };
 }

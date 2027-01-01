@@ -1,4 +1,6 @@
-export const SITE_URL = "https://www.sariskaforesttrails.com";
+import { BASE_PATH } from "./site-path";
+
+export const SITE_URL = `https://sajidhamdard.github.io${BASE_PATH}`;
 
 export const SITE_DESCRIPTION =
   "A peaceful nature retreat near Sariska Tiger Reserve, surrounded by the Aravalli Hills. Discover thoughtful stays, warm hospitality and memorable moments at Sariska Forest Trails.";

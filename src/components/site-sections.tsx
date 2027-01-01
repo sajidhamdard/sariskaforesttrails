@@ -161,7 +161,7 @@ export function RoomsSection() {
 
             return (
               <article className="room-card" key={room.name}>
-                <a
+                <Link
                   className="room-card__image image-frame"
                   href={room.href}
                 >
@@ -174,16 +174,16 @@ export function RoomsSection() {
                   <span className="room-card__index" aria-hidden="true">
                     0{index + 1}
                   </span>
-                </a>
+                </Link>
                 <div className="room-card__content">
                   <div>
                     <h3>{room.name}</h3>
                     <p>{room.description}</p>
                   </div>
                   <div className="room-card__actions">
-                    <a className="text-link" href={room.href}>
+                    <Link className="text-link" href={room.href}>
                       Explore room <ArrowUpRight size={15} aria-hidden="true" />
-                    </a>
+                    </Link>
                     <EnquiryLink
                       message={getRoomEnquiryMessage(room.name)}
                       className="button button--small button--green"

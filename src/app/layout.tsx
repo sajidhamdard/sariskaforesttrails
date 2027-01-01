@@ -37,7 +37,7 @@ export const metadata: Metadata = {
     type: "website",
     images: [
       {
-        url: heroPhoto.src,
+        url: `${SITE_URL}${heroPhoto.src}`,
         width: 2000,
         alt: heroPhoto.alt,
       },
@@ -47,7 +47,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Sariska Forest Trails | Nature's Lap. Timeless Escape.",
     description: SITE_DESCRIPTION,
-    images: [heroPhoto.src],
+    images: [`${SITE_URL}${heroPhoto.src}`],
   },
 };
 

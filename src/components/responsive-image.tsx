@@ -1,4 +1,5 @@
 import Image, { type ImageProps } from "next/image";
+import { publicAssetPath } from "@/lib/site-path";
 
 export interface ResponsiveImageAsset {
   src: string;
@@ -25,7 +26,7 @@ function makeSrcSet(
   return Object.entries(variants ?? {})
     .filter((entry): entry is [string, string] => typeof entry[1] === "string")
     .sort(([firstWidth], [secondWidth]) => Number(firstWidth) - Number(secondWidth))
-    .map(([width, src]) => `${src} ${width}w`)
+    .map(([width, src]) => `${publicAssetPath(src)} ${width}w`)
     .join(", ");
 }
 
@@ -39,12 +40,12 @@ export default function ResponsiveImage({
   const isThumbnail = rendition === "thumbnail";
   const webpSrcSet = isThumbnail
     ? photo.thumbnailSrc
-      ? `${photo.thumbnailSrc} 600w`
+      ? `${publicAssetPath(photo.thumbnailSrc)} 600w`
       : ""
     : makeSrcSet(photo.variants);
   const avifSrcSet = isThumbnail
     ? photo.thumbnailAvifSrc
-      ? `${photo.thumbnailAvifSrc} 600w`
+      ? `${publicAssetPath(photo.thumbnailAvifSrc)} 600w`
       : ""
     : makeSrcSet(photo.avifVariants);
   const fallbackSrc = isThumbnail
@@ -57,14 +58,14 @@ export default function ResponsiveImage({
         <source
           type="image/avif"
           media="(max-width: 640px)"
-          srcSet={photo.mobileAvifSrc}
+          srcSet={publicAssetPath(photo.mobileAvifSrc)}
         />
       )}
       {photo.mobileSrc && (
         <source
           type="image/webp"
           media="(max-width: 640px)"
-          srcSet={photo.mobileSrc}
+          srcSet={publicAssetPath(photo.mobileSrc)}
         />
       )}
       {avifSrcSet && (
@@ -75,7 +76,7 @@ export default function ResponsiveImage({
       )}
       <Image
         {...imageProps}
-        src={fallbackSrc}
+        src={publicAssetPath(fallbackSrc)}
         alt={alt}
         sizes={sizes}
         unoptimized
