@@ -1,0 +1,762 @@
+{
+  "logo": {
+    "originalPath": "assets/logo.png",
+    "src": "/assets/optimized/logo-399.webp",
+    "alt": "Sariska Forest Trails",
+    "variants": {
+      "399": "/assets/optimized/logo-399.webp"
+    },
+    "avifVariants": {}
+  },
+  "photos": [
+    {
+      "id": "hero",
+      "originalPath": "assets/Selected/Garden/5P6A6770.jpg",
+      "src": "/assets/optimized/hero-1920.webp",
+      "category": "grounds",
+      "alt": "A tree-lined walkway leading between cottages at Sariska Forest Trails",
+      "usage": [
+        "hero",
+        "gallery"
+      ],
+      "variants": {
+        "480": "/assets/optimized/hero-480.webp",
+        "768": "/assets/optimized/hero-768.webp",
+        "1024": "/assets/optimized/hero-1024.webp",
+        "1440": "/assets/optimized/hero-1440.webp",
+        "1920": "/assets/optimized/hero-1920.webp"
+      },
+      "avifVariants": {},
+      "thumbnailSrc": "/assets/optimized/hero-thumb.webp",
+      "mobileSrc": "/assets/optimized/hero-mobile.webp"
+    },
+    {
+      "id": "cottage-path",
+      "originalPath": "assets/Selected/CottageRoom/5P6A6887.jpg",
+      "src": "/assets/optimized/cottage-path-1440.webp",
+      "category": "grounds",
+      "alt": "A quiet path shaded by trees within the resort grounds",
+      "usage": [
+        "experiences",
+        "gallery"
+      ],
+      "variants": {
+        "480": "/assets/optimized/cottage-path-480.webp",
+        "768": "/assets/optimized/cottage-path-768.webp",
+        "1024": "/assets/optimized/cottage-path-1024.webp",
+        "1440": "/assets/optimized/cottage-path-1440.webp"
+      },
+      "avifVariants": {},
+      "thumbnailSrc": "/assets/optimized/cottage-path-thumb.webp"
+    },
+    {
+      "id": "cottage-room",
+      "originalPath": "assets/Selected/CottageRoom/5P6A6899.JPG",
+      "src": "/assets/optimized/cottage-room-1440.webp",
+      "category": "rooms",
+      "alt": "Cottage room with a comfortable bed and sitting area",
+      "usage": [
+        "rooms",
+        "gallery"
+      ],
+      "variants": {
+        "480": "/assets/optimized/cottage-room-480.webp",
+        "768": "/assets/optimized/cottage-room-768.webp",
+        "1024": "/assets/optimized/cottage-room-1024.webp",
+        "1440": "/assets/optimized/cottage-room-1440.webp"
+      },
+      "avifVariants": {},
+      "thumbnailSrc": "/assets/optimized/cottage-room-thumb.webp"
+    },
+    {
+      "id": "cottage-room-detail",
+      "originalPath": "assets/Selected/CottageRoom/5P6A6901.JPG",
+      "src": "/assets/optimized/cottage-room-detail-1440.webp",
+      "category": "rooms",
+      "alt": "A bright cottage bedroom at Sariska Forest Trails",
+      "usage": [
+        "gallery"
+      ],
+      "variants": {
+        "480": "/assets/optimized/cottage-room-detail-480.webp",
+        "768": "/assets/optimized/cottage-room-detail-768.webp",
+        "1024": "/assets/optimized/cottage-room-detail-1024.webp",
+        "1440": "/assets/optimized/cottage-room-detail-1440.webp"
+      },
+      "avifVariants": {},
+      "thumbnailSrc": "/assets/optimized/cottage-room-detail-thumb.webp"
+    },
+    {
+      "id": "cottage-room-window",
+      "originalPath": "assets/Selected/CottageRoom/5P6A6904.JPG",
+      "src": "/assets/optimized/cottage-room-window-1440.webp",
+      "category": "rooms",
+      "alt": "A cottage bedroom with windows opening toward greenery",
+      "usage": [
+        "gallery"
+      ],
+      "variants": {
+        "480": "/assets/optimized/cottage-room-window-480.webp",
+        "768": "/assets/optimized/cottage-room-window-768.webp",
+        "1024": "/assets/optimized/cottage-room-window-1024.webp",
+        "1440": "/assets/optimized/cottage-room-window-1440.webp"
+      },
+      "avifVariants": {},
+      "thumbnailSrc": "/assets/optimized/cottage-room-window-thumb.webp"
+    },
+    {
+      "id": "family-room",
+      "originalPath": "assets/Selected/Famliy Room/5P6A6844.JPG",
+      "src": "/assets/optimized/family-room-1440.webp",
+      "category": "rooms",
+      "alt": "Family room with a spacious bed and forest-facing windows",
+      "usage": [
+        "rooms",
+        "gallery"
+      ],
+      "variants": {
+        "480": "/assets/optimized/family-room-480.webp",
+        "768": "/assets/optimized/family-room-768.webp",
+        "1024": "/assets/optimized/family-room-1024.webp",
+        "1440": "/assets/optimized/family-room-1440.webp"
+      },
+      "avifVariants": {},
+      "thumbnailSrc": "/assets/optimized/family-room-thumb.webp"
+    },
+    {
+      "id": "family-room-window",
+      "originalPath": "assets/Selected/Famliy Room/5P6A6846.JPG",
+      "src": "/assets/optimized/family-room-window-1440.webp",
+      "category": "rooms",
+      "alt": "Family room with a seating corner beside the windows",
+      "usage": [
+        "gallery"
+      ],
+      "variants": {
+        "480": "/assets/optimized/family-room-window-480.webp",
+        "768": "/assets/optimized/family-room-window-768.webp",
+        "1024": "/assets/optimized/family-room-window-1024.webp",
+        "1440": "/assets/optimized/family-room-window-1440.webp"
+      },
+      "avifVariants": {},
+      "thumbnailSrc": "/assets/optimized/family-room-window-thumb.webp"
+    },
+    {
+      "id": "family-room-bright",
+      "originalPath": "assets/Selected/Famliy Room/5P6A6850.JPG",
+      "src": "/assets/optimized/family-room-bright-1440.webp",
+      "category": "rooms",
+      "alt": "A naturally lit family bedroom",
+      "usage": [
+        "gallery"
+      ],
+      "variants": {
+        "480": "/assets/optimized/family-room-bright-480.webp",
+        "768": "/assets/optimized/family-room-bright-768.webp",
+        "1024": "/assets/optimized/family-room-bright-1024.webp",
+        "1440": "/assets/optimized/family-room-bright-1440.webp"
+      },
+      "avifVariants": {},
+      "thumbnailSrc": "/assets/optimized/family-room-bright-thumb.webp"
+    },
+    {
+      "id": "family-room-bed",
+      "originalPath": "assets/Selected/Famliy Room/5P6A6854.JPG",
+      "src": "/assets/optimized/family-room-bed-1440.webp",
+      "category": "rooms",
+      "alt": "A neatly prepared family room at the resort",
+      "usage": [
+        "gallery"
+      ],
+      "variants": {
+        "480": "/assets/optimized/family-room-bed-480.webp",
+        "768": "/assets/optimized/family-room-bed-768.webp",
+        "1024": "/assets/optimized/family-room-bed-1024.webp",
+        "1440": "/assets/optimized/family-room-bed-1440.webp"
+      },
+      "avifVariants": {},
+      "thumbnailSrc": "/assets/optimized/family-room-bed-thumb.webp"
+    },
+    {
+      "id": "family-room-interior",
+      "originalPath": "assets/Selected/Famliy Room/5P6A6856.JPG",
+      "src": "/assets/optimized/family-room-interior-1440.webp",
+      "category": "rooms",
+      "alt": "An interior view of a family accommodation",
+      "usage": [
+        "gallery"
+      ],
+      "variants": {
+        "480": "/assets/optimized/family-room-interior-480.webp",
+        "768": "/assets/optimized/family-room-interior-768.webp",
+        "1024": "/assets/optimized/family-room-interior-1024.webp",
+        "1440": "/assets/optimized/family-room-interior-1440.webp"
+      },
+      "avifVariants": {},
+      "thumbnailSrc": "/assets/optimized/family-room-interior-thumb.webp"
+    },
+    {
+      "id": "family-cottage",
+      "originalPath": "assets/Selected/Famliy Room/5P6A6875.jpg",
+      "src": "/assets/optimized/family-cottage-1440.webp",
+      "category": "grounds",
+      "alt": "A cottage nestled among the resort trees",
+      "usage": [
+        "gallery"
+      ],
+      "variants": {
+        "480": "/assets/optimized/family-cottage-480.webp",
+        "768": "/assets/optimized/family-cottage-768.webp",
+        "1024": "/assets/optimized/family-cottage-1024.webp",
+        "1440": "/assets/optimized/family-cottage-1440.webp"
+      },
+      "avifVariants": {},
+      "thumbnailSrc": "/assets/optimized/family-cottage-thumb.webp"
+    },
+    {
+      "id": "family-cottage-evening",
+      "originalPath": "assets/Selected/Famliy Room/5P6A6881.jpg",
+      "src": "/assets/optimized/family-cottage-evening-1440.webp",
+      "category": "grounds",
+      "alt": "A cottage surrounded by mature trees",
+      "usage": [
+        "gallery"
+      ],
+      "variants": {
+        "480": "/assets/optimized/family-cottage-evening-480.webp",
+        "768": "/assets/optimized/family-cottage-evening-768.webp",
+        "1024": "/assets/optimized/family-cottage-evening-1024.webp",
+        "1440": "/assets/optimized/family-cottage-evening-1440.webp"
+      },
+      "avifVariants": {},
+      "thumbnailSrc": "/assets/optimized/family-cottage-evening-thumb.webp"
+    },
+    {
+      "id": "dining-table",
+      "originalPath": "assets/Selected/Food/5P6A6640.JPG",
+      "src": "/assets/optimized/dining-table-1440.webp",
+      "category": "dining",
+      "alt": "A meal served at Sariska Forest Trails",
+      "usage": [
+        "gallery"
+      ],
+      "variants": {
+        "480": "/assets/optimized/dining-table-480.webp",
+        "768": "/assets/optimized/dining-table-768.webp",
+        "1024": "/assets/optimized/dining-table-1024.webp",
+        "1440": "/assets/optimized/dining-table-1440.webp"
+      },
+      "avifVariants": {},
+      "thumbnailSrc": "/assets/optimized/dining-table-thumb.webp"
+    },
+    {
+      "id": "garden-deck",
+      "originalPath": "assets/Selected/Garden/5P6A6765.jpg",
+      "src": "/assets/optimized/garden-deck-1440.webp",
+      "category": "garden",
+      "alt": "Outdoor seating on a garden deck with the Aravalli hills beyond",
+      "usage": [
+        "garden",
+        "gallery"
+      ],
+      "variants": {
+        "480": "/assets/optimized/garden-deck-480.webp",
+        "768": "/assets/optimized/garden-deck-768.webp",
+        "1024": "/assets/optimized/garden-deck-1024.webp",
+        "1440": "/assets/optimized/garden-deck-1440.webp"
+      },
+      "avifVariants": {},
+      "thumbnailSrc": "/assets/optimized/garden-deck-thumb.webp"
+    },
+    {
+      "id": "garden-walkway",
+      "originalPath": "assets/Selected/Garden/5P6A6769.jpg",
+      "src": "/assets/optimized/garden-walkway-1440.webp",
+      "category": "garden",
+      "alt": "A garden walkway leading past a cottage",
+      "usage": [
+        "gallery"
+      ],
+      "variants": {
+        "480": "/assets/optimized/garden-walkway-480.webp",
+        "768": "/assets/optimized/garden-walkway-768.webp",
+        "1024": "/assets/optimized/garden-walkway-1024.webp",
+        "1440": "/assets/optimized/garden-walkway-1440.webp"
+      },
+      "avifVariants": {},
+      "thumbnailSrc": "/assets/optimized/garden-walkway-thumb.webp"
+    },
+    {
+      "id": "garden-courtyard",
+      "originalPath": "assets/Selected/Garden/5P6A6773.jpg",
+      "src": "/assets/optimized/garden-courtyard-1440.webp",
+      "category": "garden",
+      "alt": "A green courtyard among the resort cottages",
+      "usage": [
+        "gallery"
+      ],
+      "variants": {
+        "480": "/assets/optimized/garden-courtyard-480.webp",
+        "768": "/assets/optimized/garden-courtyard-768.webp",
+        "1024": "/assets/optimized/garden-courtyard-1024.webp",
+        "1440": "/assets/optimized/garden-courtyard-1440.webp"
+      },
+      "avifVariants": {},
+      "thumbnailSrc": "/assets/optimized/garden-courtyard-thumb.webp"
+    },
+    {
+      "id": "poolside-table",
+      "originalPath": "assets/Selected/Pool/5P6A6720.jpg",
+      "src": "/assets/optimized/poolside-table-1440.webp",
+      "category": "pool",
+      "alt": "A shaded outdoor table beside the resort swimming pool",
+      "usage": [
+        "gallery"
+      ],
+      "variants": {
+        "480": "/assets/optimized/poolside-table-480.webp",
+        "768": "/assets/optimized/poolside-table-768.webp",
+        "1024": "/assets/optimized/poolside-table-1024.webp",
+        "1440": "/assets/optimized/poolside-table-1440.webp"
+      },
+      "avifVariants": {},
+      "thumbnailSrc": "/assets/optimized/poolside-table-thumb.webp"
+    },
+    {
+      "id": "pool-garden",
+      "originalPath": "assets/Selected/Pool/5P6A6981.jpg",
+      "src": "/assets/optimized/pool-garden-1440.webp",
+      "category": "pool",
+      "alt": "The swimming pool set among green resort grounds",
+      "usage": [
+        "gallery"
+      ],
+      "variants": {
+        "480": "/assets/optimized/pool-garden-480.webp",
+        "768": "/assets/optimized/pool-garden-768.webp",
+        "1024": "/assets/optimized/pool-garden-1024.webp",
+        "1440": "/assets/optimized/pool-garden-1440.webp"
+      },
+      "avifVariants": {},
+      "thumbnailSrc": "/assets/optimized/pool-garden-thumb.webp"
+    },
+    {
+      "id": "pool-canopy",
+      "originalPath": "assets/Selected/Pool/5P6A6983.jpg",
+      "src": "/assets/optimized/pool-canopy-1440.webp",
+      "category": "pool",
+      "alt": "A view across the outdoor pool and its shaded seating",
+      "usage": [
+        "gallery"
+      ],
+      "variants": {
+        "480": "/assets/optimized/pool-canopy-480.webp",
+        "768": "/assets/optimized/pool-canopy-768.webp",
+        "1024": "/assets/optimized/pool-canopy-1024.webp",
+        "1440": "/assets/optimized/pool-canopy-1440.webp"
+      },
+      "avifVariants": {},
+      "thumbnailSrc": "/assets/optimized/pool-canopy-thumb.webp"
+    },
+    {
+      "id": "pool-view",
+      "originalPath": "assets/Selected/Pool/5P6A6985.jpg",
+      "src": "/assets/optimized/pool-view-1440.webp",
+      "category": "pool",
+      "alt": "The swimming pool framed by trees and open sky",
+      "usage": [
+        "gallery"
+      ],
+      "variants": {
+        "480": "/assets/optimized/pool-view-480.webp",
+        "768": "/assets/optimized/pool-view-768.webp",
+        "1024": "/assets/optimized/pool-view-1024.webp",
+        "1440": "/assets/optimized/pool-view-1440.webp"
+      },
+      "avifVariants": {},
+      "thumbnailSrc": "/assets/optimized/pool-view-thumb.webp"
+    },
+    {
+      "id": "pool",
+      "originalPath": "assets/Selected/Pool/5P6A6988.jpg",
+      "src": "/assets/optimized/pool-1440.webp",
+      "category": "pool",
+      "alt": "A long swimming pool surrounded by the Aravalli landscape",
+      "usage": [
+        "pool",
+        "gallery"
+      ],
+      "variants": {
+        "480": "/assets/optimized/pool-480.webp",
+        "768": "/assets/optimized/pool-768.webp",
+        "1024": "/assets/optimized/pool-1024.webp",
+        "1440": "/assets/optimized/pool-1440.webp"
+      },
+      "avifVariants": {},
+      "thumbnailSrc": "/assets/optimized/pool-thumb.webp"
+    },
+    {
+      "id": "pool-sunset",
+      "originalPath": "assets/Selected/Pool/5P6A6991.jpg",
+      "src": "/assets/optimized/pool-sunset-1440.webp",
+      "category": "pool",
+      "alt": "The resort pool with hills visible in the distance",
+      "usage": [
+        "gallery"
+      ],
+      "variants": {
+        "480": "/assets/optimized/pool-sunset-480.webp",
+        "768": "/assets/optimized/pool-sunset-768.webp",
+        "1024": "/assets/optimized/pool-sunset-1024.webp",
+        "1440": "/assets/optimized/pool-sunset-1440.webp"
+      },
+      "avifVariants": {},
+      "thumbnailSrc": "/assets/optimized/pool-sunset-thumb.webp"
+    },
+    {
+      "id": "resort-cottage",
+      "originalPath": "assets/Selected/Reception/5P6A6963.jpg",
+      "src": "/assets/optimized/resort-cottage-1440.webp",
+      "category": "resort",
+      "alt": "A cottage set among leafy resort grounds",
+      "usage": [
+        "gallery"
+      ],
+      "variants": {
+        "480": "/assets/optimized/resort-cottage-480.webp",
+        "768": "/assets/optimized/resort-cottage-768.webp",
+        "1024": "/assets/optimized/resort-cottage-1024.webp",
+        "1440": "/assets/optimized/resort-cottage-1440.webp"
+      },
+      "avifVariants": {},
+      "thumbnailSrc": "/assets/optimized/resort-cottage-thumb.webp"
+    },
+    {
+      "id": "resort-garden",
+      "originalPath": "assets/Selected/Reception/5P6A6964.jpg",
+      "src": "/assets/optimized/resort-garden-1440.webp",
+      "category": "resort",
+      "alt": "A shaded garden path beside the resort cottages",
+      "usage": [
+        "about",
+        "gallery"
+      ],
+      "variants": {
+        "480": "/assets/optimized/resort-garden-480.webp",
+        "768": "/assets/optimized/resort-garden-768.webp",
+        "1024": "/assets/optimized/resort-garden-1024.webp",
+        "1440": "/assets/optimized/resort-garden-1440.webp"
+      },
+      "avifVariants": {},
+      "thumbnailSrc": "/assets/optimized/resort-garden-thumb.webp"
+    },
+    {
+      "id": "resort-trees",
+      "originalPath": "assets/Selected/Reception/5P6A6966.jpg",
+      "src": "/assets/optimized/resort-trees-1440.webp",
+      "category": "resort",
+      "alt": "A mature tree at the heart of the resort grounds",
+      "usage": [
+        "gallery"
+      ],
+      "variants": {
+        "480": "/assets/optimized/resort-trees-480.webp",
+        "768": "/assets/optimized/resort-trees-768.webp",
+        "1024": "/assets/optimized/resort-trees-1024.webp",
+        "1440": "/assets/optimized/resort-trees-1440.webp"
+      },
+      "avifVariants": {},
+      "thumbnailSrc": "/assets/optimized/resort-trees-thumb.webp"
+    },
+    {
+      "id": "reception",
+      "originalPath": "assets/Selected/Reception/5P6A6968.jpg",
+      "src": "/assets/optimized/reception-1440.webp",
+      "category": "resort",
+      "alt": "The resort reception lounge",
+      "usage": [
+        "gallery"
+      ],
+      "variants": {
+        "480": "/assets/optimized/reception-480.webp",
+        "768": "/assets/optimized/reception-768.webp",
+        "1024": "/assets/optimized/reception-1024.webp",
+        "1440": "/assets/optimized/reception-1440.webp"
+      },
+      "avifVariants": {},
+      "thumbnailSrc": "/assets/optimized/reception-thumb.webp"
+    },
+    {
+      "id": "reception-room",
+      "originalPath": "assets/Selected/Reception/5P6A6971.jpg",
+      "src": "/assets/optimized/reception-room-1440.webp",
+      "category": "resort",
+      "alt": "A comfortable indoor lounge at the resort",
+      "usage": [
+        "gallery"
+      ],
+      "variants": {
+        "480": "/assets/optimized/reception-room-480.webp",
+        "768": "/assets/optimized/reception-room-768.webp",
+        "1024": "/assets/optimized/reception-room-1024.webp",
+        "1440": "/assets/optimized/reception-room-1440.webp"
+      },
+      "avifVariants": {},
+      "thumbnailSrc": "/assets/optimized/reception-room-thumb.webp"
+    },
+    {
+      "id": "reception-seating",
+      "originalPath": "assets/Selected/Reception/5P6A6972.jpg",
+      "src": "/assets/optimized/reception-seating-1440.webp",
+      "category": "resort",
+      "alt": "Guest seating in a bright reception area",
+      "usage": [
+        "gallery"
+      ],
+      "variants": {
+        "480": "/assets/optimized/reception-seating-480.webp",
+        "768": "/assets/optimized/reception-seating-768.webp",
+        "1024": "/assets/optimized/reception-seating-1024.webp",
+        "1440": "/assets/optimized/reception-seating-1440.webp"
+      },
+      "avifVariants": {},
+      "thumbnailSrc": "/assets/optimized/reception-seating-thumb.webp"
+    },
+    {
+      "id": "restaurant",
+      "originalPath": "assets/Selected/Restaurent/5P6A6952.jpg",
+      "src": "/assets/optimized/restaurant-1440.webp",
+      "category": "dining",
+      "alt": "The dining room at Sariska Forest Trails Restaurant",
+      "usage": [
+        "restaurant",
+        "gallery"
+      ],
+      "variants": {
+        "480": "/assets/optimized/restaurant-480.webp",
+        "768": "/assets/optimized/restaurant-768.webp",
+        "1024": "/assets/optimized/restaurant-1024.webp",
+        "1440": "/assets/optimized/restaurant-1440.webp"
+      },
+      "avifVariants": {},
+      "thumbnailSrc": "/assets/optimized/restaurant-thumb.webp"
+    },
+    {
+      "id": "restaurant-wide",
+      "originalPath": "assets/Selected/Restaurent/5P6A6950.jpg",
+      "src": "/assets/optimized/restaurant-wide-1440.webp",
+      "category": "dining",
+      "alt": "A wide view of the in-house restaurant dining room",
+      "usage": [
+        "gallery"
+      ],
+      "variants": {
+        "480": "/assets/optimized/restaurant-wide-480.webp",
+        "768": "/assets/optimized/restaurant-wide-768.webp",
+        "1024": "/assets/optimized/restaurant-wide-1024.webp",
+        "1440": "/assets/optimized/restaurant-wide-1440.webp"
+      },
+      "avifVariants": {},
+      "thumbnailSrc": "/assets/optimized/restaurant-wide-thumb.webp"
+    },
+    {
+      "id": "restaurant-tables",
+      "originalPath": "assets/Selected/Restaurent/5P6A6954.jpg",
+      "src": "/assets/optimized/restaurant-tables-1440.webp",
+      "category": "dining",
+      "alt": "Restaurant tables arranged for guests",
+      "usage": [
+        "gallery"
+      ],
+      "variants": {
+        "480": "/assets/optimized/restaurant-tables-480.webp",
+        "768": "/assets/optimized/restaurant-tables-768.webp",
+        "1024": "/assets/optimized/restaurant-tables-1024.webp",
+        "1440": "/assets/optimized/restaurant-tables-1440.webp"
+      },
+      "avifVariants": {},
+      "thumbnailSrc": "/assets/optimized/restaurant-tables-thumb.webp"
+    },
+    {
+      "id": "restaurant-interior",
+      "originalPath": "assets/Selected/Restaurent/5P6A6955.jpg",
+      "src": "/assets/optimized/restaurant-interior-1440.webp",
+      "category": "dining",
+      "alt": "An interior view of the multi-cuisine restaurant",
+      "usage": [
+        "gallery"
+      ],
+      "variants": {
+        "480": "/assets/optimized/restaurant-interior-480.webp",
+        "768": "/assets/optimized/restaurant-interior-768.webp",
+        "1024": "/assets/optimized/restaurant-interior-1024.webp",
+        "1440": "/assets/optimized/restaurant-interior-1440.webp"
+      },
+      "avifVariants": {},
+      "thumbnailSrc": "/assets/optimized/restaurant-interior-thumb.webp"
+    },
+    {
+      "id": "restaurant-garden",
+      "originalPath": "assets/Selected/Restaurent/5P6A6958.jpg",
+      "src": "/assets/optimized/restaurant-garden-1440.webp",
+      "category": "dining",
+      "alt": "A garden walkway near the in-house restaurant",
+      "usage": [
+        "gallery"
+      ],
+      "variants": {
+        "480": "/assets/optimized/restaurant-garden-480.webp",
+        "768": "/assets/optimized/restaurant-garden-768.webp",
+        "1024": "/assets/optimized/restaurant-garden-1024.webp",
+        "1440": "/assets/optimized/restaurant-garden-1440.webp"
+      },
+      "avifVariants": {},
+      "thumbnailSrc": "/assets/optimized/restaurant-garden-thumb.webp"
+    },
+    {
+      "id": "restaurant-corner",
+      "originalPath": "assets/Selected/Restaurent/5P6A6977.jpg",
+      "src": "/assets/optimized/restaurant-corner-1440.webp",
+      "category": "dining",
+      "alt": "A welcoming dining corner inside the restaurant",
+      "usage": [
+        "gallery"
+      ],
+      "variants": {
+        "480": "/assets/optimized/restaurant-corner-480.webp",
+        "768": "/assets/optimized/restaurant-corner-768.webp",
+        "1024": "/assets/optimized/restaurant-corner-1024.webp",
+        "1440": "/assets/optimized/restaurant-corner-1440.webp"
+      },
+      "avifVariants": {},
+      "thumbnailSrc": "/assets/optimized/restaurant-corner-thumb.webp"
+    },
+    {
+      "id": "suite-room",
+      "originalPath": "assets/Selected/Suit Room/5P6A6660.JPG",
+      "src": "/assets/optimized/suite-room-1440.webp",
+      "category": "rooms",
+      "alt": "A suite room prepared for a relaxing stay",
+      "usage": [
+        "rooms",
+        "gallery"
+      ],
+      "variants": {
+        "480": "/assets/optimized/suite-room-480.webp",
+        "768": "/assets/optimized/suite-room-768.webp",
+        "1024": "/assets/optimized/suite-room-1024.webp",
+        "1440": "/assets/optimized/suite-room-1440.webp"
+      },
+      "avifVariants": {},
+      "thumbnailSrc": "/assets/optimized/suite-room-thumb.webp"
+    },
+    {
+      "id": "suite-room-window",
+      "originalPath": "assets/Selected/Suit Room/5P6A6665.JPG",
+      "src": "/assets/optimized/suite-room-window-1440.webp",
+      "category": "rooms",
+      "alt": "Suite room with a bright window and comfortable bed",
+      "usage": [
+        "gallery"
+      ],
+      "variants": {
+        "480": "/assets/optimized/suite-room-window-480.webp",
+        "768": "/assets/optimized/suite-room-window-768.webp",
+        "1024": "/assets/optimized/suite-room-window-1024.webp",
+        "1440": "/assets/optimized/suite-room-window-1440.webp"
+      },
+      "avifVariants": {},
+      "thumbnailSrc": "/assets/optimized/suite-room-window-thumb.webp"
+    },
+    {
+      "id": "suite-room-interior",
+      "originalPath": "assets/Selected/Suit Room/5P6A6669.JPG",
+      "src": "/assets/optimized/suite-room-interior-1440.webp",
+      "category": "rooms",
+      "alt": "An interior view of a suite accommodation",
+      "usage": [
+        "gallery"
+      ],
+      "variants": {
+        "480": "/assets/optimized/suite-room-interior-480.webp",
+        "768": "/assets/optimized/suite-room-interior-768.webp",
+        "1024": "/assets/optimized/suite-room-interior-1024.webp",
+        "1440": "/assets/optimized/suite-room-interior-1440.webp"
+      },
+      "avifVariants": {},
+      "thumbnailSrc": "/assets/optimized/suite-room-interior-thumb.webp"
+    },
+    {
+      "id": "suite-room-seating",
+      "originalPath": "assets/Selected/Suit Room/5P6A6673.JPG",
+      "src": "/assets/optimized/suite-room-seating-1440.webp",
+      "category": "rooms",
+      "alt": "A suite room with a seating space beside the windows",
+      "usage": [
+        "gallery"
+      ],
+      "variants": {
+        "480": "/assets/optimized/suite-room-seating-480.webp",
+        "768": "/assets/optimized/suite-room-seating-768.webp",
+        "1024": "/assets/optimized/suite-room-seating-1024.webp",
+        "1440": "/assets/optimized/suite-room-seating-1440.webp"
+      },
+      "avifVariants": {},
+      "thumbnailSrc": "/assets/optimized/suite-room-seating-thumb.webp"
+    },
+    {
+      "id": "suite-room-detail",
+      "originalPath": "assets/Selected/Suit Room/5P6A6687.JPG",
+      "src": "/assets/optimized/suite-room-detail-1440.webp",
+      "category": "rooms",
+      "alt": "A comfortable suite bedroom at Sariska Forest Trails",
+      "usage": [
+        "gallery"
+      ],
+      "variants": {
+        "480": "/assets/optimized/suite-room-detail-480.webp",
+        "768": "/assets/optimized/suite-room-detail-768.webp",
+        "1024": "/assets/optimized/suite-room-detail-1024.webp",
+        "1440": "/assets/optimized/suite-room-detail-1440.webp"
+      },
+      "avifVariants": {},
+      "thumbnailSrc": "/assets/optimized/suite-room-detail-thumb.webp"
+    },
+    {
+      "id": "suite-room-lounge",
+      "originalPath": "assets/Selected/Suit Room/5P6A6820.jpg",
+      "src": "/assets/optimized/suite-room-lounge-1440.webp",
+      "category": "rooms",
+      "alt": "A suite room with a small lounge area",
+      "usage": [
+        "gallery"
+      ],
+      "variants": {
+        "480": "/assets/optimized/suite-room-lounge-480.webp",
+        "768": "/assets/optimized/suite-room-lounge-768.webp",
+        "1024": "/assets/optimized/suite-room-lounge-1024.webp",
+        "1440": "/assets/optimized/suite-room-lounge-1440.webp"
+      },
+      "avifVariants": {},
+      "thumbnailSrc": "/assets/optimized/suite-room-lounge-thumb.webp"
+    },
+    {
+      "id": "suite-cottage",
+      "originalPath": "assets/Selected/Suit Room/5P6A6827.jpg",
+      "src": "/assets/optimized/suite-cottage-1440.webp",
+      "category": "grounds",
+      "alt": "A cottage surrounded by landscaped greenery",
+      "usage": [
+        "gallery"
+      ],
+      "variants": {
+        "480": "/assets/optimized/suite-cottage-480.webp",
+        "768": "/assets/optimized/suite-cottage-768.webp",
+        "1024": "/assets/optimized/suite-cottage-1024.webp",
+        "1440": "/assets/optimized/suite-cottage-1440.webp"
+      },
+      "avifVariants": {},
+      "thumbnailSrc": "/assets/optimized/suite-cottage-thumb.webp"
+    }
+  ]
+}
