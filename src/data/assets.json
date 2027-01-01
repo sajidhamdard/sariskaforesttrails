@@ -26,9 +26,17 @@
         "1440": "/assets/optimized/hero-1440.webp",
         "1920": "/assets/optimized/hero-1920.webp"
       },
-      "avifVariants": {},
+      "avifVariants": {
+        "480": "/assets/optimized/hero-480.avif",
+        "768": "/assets/optimized/hero-768.avif",
+        "1024": "/assets/optimized/hero-1024.avif",
+        "1440": "/assets/optimized/hero-1440.avif",
+        "1920": "/assets/optimized/hero-1920.avif"
+      },
       "thumbnailSrc": "/assets/optimized/hero-thumb.webp",
-      "mobileSrc": "/assets/optimized/hero-mobile.webp"
+      "mobileSrc": "/assets/optimized/hero-mobile.webp",
+      "thumbnailAvifSrc": "/assets/optimized/hero-thumb.avif",
+      "mobileAvifSrc": "/assets/optimized/hero-mobile.avif"
     },
     {
       "id": "cottage-path",
@@ -47,7 +55,8 @@
         "1440": "/assets/optimized/cottage-path-1440.webp"
       },
       "avifVariants": {},
-      "thumbnailSrc": "/assets/optimized/cottage-path-thumb.webp"
+      "thumbnailSrc": "/assets/optimized/cottage-path-thumb.webp",
+      "thumbnailAvifSrc": "/assets/optimized/cottage-path-thumb.avif"
     },
     {
       "id": "cottage-room",
@@ -66,7 +75,8 @@
         "1440": "/assets/optimized/cottage-room-1440.webp"
       },
       "avifVariants": {},
-      "thumbnailSrc": "/assets/optimized/cottage-room-thumb.webp"
+      "thumbnailSrc": "/assets/optimized/cottage-room-thumb.webp",
+      "thumbnailAvifSrc": "/assets/optimized/cottage-room-thumb.avif"
     },
     {
       "id": "cottage-room-detail",
@@ -84,7 +94,8 @@
         "1440": "/assets/optimized/cottage-room-detail-1440.webp"
       },
       "avifVariants": {},
-      "thumbnailSrc": "/assets/optimized/cottage-room-detail-thumb.webp"
+      "thumbnailSrc": "/assets/optimized/cottage-room-detail-thumb.webp",
+      "thumbnailAvifSrc": "/assets/optimized/cottage-room-detail-thumb.avif"
     },
     {
       "id": "cottage-room-window",
@@ -102,7 +113,8 @@
         "1440": "/assets/optimized/cottage-room-window-1440.webp"
       },
       "avifVariants": {},
-      "thumbnailSrc": "/assets/optimized/cottage-room-window-thumb.webp"
+      "thumbnailSrc": "/assets/optimized/cottage-room-window-thumb.webp",
+      "thumbnailAvifSrc": "/assets/optimized/cottage-room-window-thumb.avif"
     },
     {
       "id": "family-room",
@@ -121,7 +133,8 @@
         "1440": "/assets/optimized/family-room-1440.webp"
       },
       "avifVariants": {},
-      "thumbnailSrc": "/assets/optimized/family-room-thumb.webp"
+      "thumbnailSrc": "/assets/optimized/family-room-thumb.webp",
+      "thumbnailAvifSrc": "/assets/optimized/family-room-thumb.avif"
     },
     {
       "id": "family-room-window",
@@ -139,7 +152,8 @@
         "1440": "/assets/optimized/family-room-window-1440.webp"
       },
       "avifVariants": {},
-      "thumbnailSrc": "/assets/optimized/family-room-window-thumb.webp"
+      "thumbnailSrc": "/assets/optimized/family-room-window-thumb.webp",
+      "thumbnailAvifSrc": "/assets/optimized/family-room-window-thumb.avif"
     },
     {
       "id": "family-room-bright",
@@ -157,7 +171,8 @@
         "1440": "/assets/optimized/family-room-bright-1440.webp"
       },
       "avifVariants": {},
-      "thumbnailSrc": "/assets/optimized/family-room-bright-thumb.webp"
+      "thumbnailSrc": "/assets/optimized/family-room-bright-thumb.webp",
+      "thumbnailAvifSrc": "/assets/optimized/family-room-bright-thumb.avif"
     },
     {
       "id": "family-room-bed",
@@ -175,7 +190,8 @@
         "1440": "/assets/optimized/family-room-bed-1440.webp"
       },
       "avifVariants": {},
-      "thumbnailSrc": "/assets/optimized/family-room-bed-thumb.webp"
+      "thumbnailSrc": "/assets/optimized/family-room-bed-thumb.webp",
+      "thumbnailAvifSrc": "/assets/optimized/family-room-bed-thumb.avif"
     },
     {
       "id": "family-room-interior",
@@ -193,7 +209,8 @@
         "1440": "/assets/optimized/family-room-interior-1440.webp"
       },
       "avifVariants": {},
-      "thumbnailSrc": "/assets/optimized/family-room-interior-thumb.webp"
+      "thumbnailSrc": "/assets/optimized/family-room-interior-thumb.webp",
+      "thumbnailAvifSrc": "/assets/optimized/family-room-interior-thumb.avif"
     },
     {
       "id": "family-cottage",
@@ -211,7 +228,8 @@
         "1440": "/assets/optimized/family-cottage-1440.webp"
       },
       "avifVariants": {},
-      "thumbnailSrc": "/assets/optimized/family-cottage-thumb.webp"
+      "thumbnailSrc": "/assets/optimized/family-cottage-thumb.webp",
+      "thumbnailAvifSrc": "/assets/optimized/family-cottage-thumb.avif"
     },
     {
       "id": "family-cottage-evening",
@@ -229,7 +247,8 @@
         "1440": "/assets/optimized/family-cottage-evening-1440.webp"
       },
       "avifVariants": {},
-      "thumbnailSrc": "/assets/optimized/family-cottage-evening-thumb.webp"
+      "thumbnailSrc": "/assets/optimized/family-cottage-evening-thumb.webp",
+      "thumbnailAvifSrc": "/assets/optimized/family-cottage-evening-thumb.avif"
     },
     {
       "id": "dining-table",
@@ -247,7 +266,8 @@
         "1440": "/assets/optimized/dining-table-1440.webp"
       },
       "avifVariants": {},
-      "thumbnailSrc": "/assets/optimized/dining-table-thumb.webp"
+      "thumbnailSrc": "/assets/optimized/dining-table-thumb.webp",
+      "thumbnailAvifSrc": "/assets/optimized/dining-table-thumb.avif"
     },
     {
       "id": "garden-deck",
@@ -266,7 +286,8 @@
         "1440": "/assets/optimized/garden-deck-1440.webp"
       },
       "avifVariants": {},
-      "thumbnailSrc": "/assets/optimized/garden-deck-thumb.webp"
+      "thumbnailSrc": "/assets/optimized/garden-deck-thumb.webp",
+      "thumbnailAvifSrc": "/assets/optimized/garden-deck-thumb.avif"
     },
     {
       "id": "garden-walkway",
@@ -284,7 +305,8 @@
         "1440": "/assets/optimized/garden-walkway-1440.webp"
       },
       "avifVariants": {},
-      "thumbnailSrc": "/assets/optimized/garden-walkway-thumb.webp"
+      "thumbnailSrc": "/assets/optimized/garden-walkway-thumb.webp",
+      "thumbnailAvifSrc": "/assets/optimized/garden-walkway-thumb.avif"
     },
     {
       "id": "garden-courtyard",
@@ -302,7 +324,8 @@
         "1440": "/assets/optimized/garden-courtyard-1440.webp"
       },
       "avifVariants": {},
-      "thumbnailSrc": "/assets/optimized/garden-courtyard-thumb.webp"
+      "thumbnailSrc": "/assets/optimized/garden-courtyard-thumb.webp",
+      "thumbnailAvifSrc": "/assets/optimized/garden-courtyard-thumb.avif"
     },
     {
       "id": "poolside-table",
@@ -320,7 +343,8 @@
         "1440": "/assets/optimized/poolside-table-1440.webp"
       },
       "avifVariants": {},
-      "thumbnailSrc": "/assets/optimized/poolside-table-thumb.webp"
+      "thumbnailSrc": "/assets/optimized/poolside-table-thumb.webp",
+      "thumbnailAvifSrc": "/assets/optimized/poolside-table-thumb.avif"
     },
     {
       "id": "pool-garden",
@@ -338,7 +362,8 @@
         "1440": "/assets/optimized/pool-garden-1440.webp"
       },
       "avifVariants": {},
-      "thumbnailSrc": "/assets/optimized/pool-garden-thumb.webp"
+      "thumbnailSrc": "/assets/optimized/pool-garden-thumb.webp",
+      "thumbnailAvifSrc": "/assets/optimized/pool-garden-thumb.avif"
     },
     {
       "id": "pool-canopy",
@@ -356,7 +381,8 @@
         "1440": "/assets/optimized/pool-canopy-1440.webp"
       },
       "avifVariants": {},
-      "thumbnailSrc": "/assets/optimized/pool-canopy-thumb.webp"
+      "thumbnailSrc": "/assets/optimized/pool-canopy-thumb.webp",
+      "thumbnailAvifSrc": "/assets/optimized/pool-canopy-thumb.avif"
     },
     {
       "id": "pool-view",
@@ -374,7 +400,8 @@
         "1440": "/assets/optimized/pool-view-1440.webp"
       },
       "avifVariants": {},
-      "thumbnailSrc": "/assets/optimized/pool-view-thumb.webp"
+      "thumbnailSrc": "/assets/optimized/pool-view-thumb.webp",
+      "thumbnailAvifSrc": "/assets/optimized/pool-view-thumb.avif"
     },
     {
       "id": "pool",
@@ -393,7 +420,8 @@
         "1440": "/assets/optimized/pool-1440.webp"
       },
       "avifVariants": {},
-      "thumbnailSrc": "/assets/optimized/pool-thumb.webp"
+      "thumbnailSrc": "/assets/optimized/pool-thumb.webp",
+      "thumbnailAvifSrc": "/assets/optimized/pool-thumb.avif"
     },
     {
       "id": "pool-sunset",
@@ -411,7 +439,8 @@
         "1440": "/assets/optimized/pool-sunset-1440.webp"
       },
       "avifVariants": {},
-      "thumbnailSrc": "/assets/optimized/pool-sunset-thumb.webp"
+      "thumbnailSrc": "/assets/optimized/pool-sunset-thumb.webp",
+      "thumbnailAvifSrc": "/assets/optimized/pool-sunset-thumb.avif"
     },
     {
       "id": "resort-cottage",
@@ -429,7 +458,8 @@
         "1440": "/assets/optimized/resort-cottage-1440.webp"
       },
       "avifVariants": {},
-      "thumbnailSrc": "/assets/optimized/resort-cottage-thumb.webp"
+      "thumbnailSrc": "/assets/optimized/resort-cottage-thumb.webp",
+      "thumbnailAvifSrc": "/assets/optimized/resort-cottage-thumb.avif"
     },
     {
       "id": "resort-garden",
@@ -448,7 +478,8 @@
         "1440": "/assets/optimized/resort-garden-1440.webp"
       },
       "avifVariants": {},
-      "thumbnailSrc": "/assets/optimized/resort-garden-thumb.webp"
+      "thumbnailSrc": "/assets/optimized/resort-garden-thumb.webp",
+      "thumbnailAvifSrc": "/assets/optimized/resort-garden-thumb.avif"
     },
     {
       "id": "resort-trees",
@@ -466,7 +497,8 @@
         "1440": "/assets/optimized/resort-trees-1440.webp"
       },
       "avifVariants": {},
-      "thumbnailSrc": "/assets/optimized/resort-trees-thumb.webp"
+      "thumbnailSrc": "/assets/optimized/resort-trees-thumb.webp",
+      "thumbnailAvifSrc": "/assets/optimized/resort-trees-thumb.avif"
     },
     {
       "id": "reception",
@@ -484,7 +516,8 @@
         "1440": "/assets/optimized/reception-1440.webp"
       },
       "avifVariants": {},
-      "thumbnailSrc": "/assets/optimized/reception-thumb.webp"
+      "thumbnailSrc": "/assets/optimized/reception-thumb.webp",
+      "thumbnailAvifSrc": "/assets/optimized/reception-thumb.avif"
     },
     {
       "id": "reception-room",
@@ -502,7 +535,8 @@
         "1440": "/assets/optimized/reception-room-1440.webp"
       },
       "avifVariants": {},
-      "thumbnailSrc": "/assets/optimized/reception-room-thumb.webp"
+      "thumbnailSrc": "/assets/optimized/reception-room-thumb.webp",
+      "thumbnailAvifSrc": "/assets/optimized/reception-room-thumb.avif"
     },
     {
       "id": "reception-seating",
@@ -520,7 +554,8 @@
         "1440": "/assets/optimized/reception-seating-1440.webp"
       },
       "avifVariants": {},
-      "thumbnailSrc": "/assets/optimized/reception-seating-thumb.webp"
+      "thumbnailSrc": "/assets/optimized/reception-seating-thumb.webp",
+      "thumbnailAvifSrc": "/assets/optimized/reception-seating-thumb.avif"
     },
     {
       "id": "restaurant",
@@ -539,7 +574,8 @@
         "1440": "/assets/optimized/restaurant-1440.webp"
       },
       "avifVariants": {},
-      "thumbnailSrc": "/assets/optimized/restaurant-thumb.webp"
+      "thumbnailSrc": "/assets/optimized/restaurant-thumb.webp",
+      "thumbnailAvifSrc": "/assets/optimized/restaurant-thumb.avif"
     },
     {
       "id": "restaurant-wide",
@@ -557,7 +593,8 @@
         "1440": "/assets/optimized/restaurant-wide-1440.webp"
       },
       "avifVariants": {},
-      "thumbnailSrc": "/assets/optimized/restaurant-wide-thumb.webp"
+      "thumbnailSrc": "/assets/optimized/restaurant-wide-thumb.webp",
+      "thumbnailAvifSrc": "/assets/optimized/restaurant-wide-thumb.avif"
     },
     {
       "id": "restaurant-tables",
@@ -575,7 +612,8 @@
         "1440": "/assets/optimized/restaurant-tables-1440.webp"
       },
       "avifVariants": {},
-      "thumbnailSrc": "/assets/optimized/restaurant-tables-thumb.webp"
+      "thumbnailSrc": "/assets/optimized/restaurant-tables-thumb.webp",
+      "thumbnailAvifSrc": "/assets/optimized/restaurant-tables-thumb.avif"
     },
     {
       "id": "restaurant-interior",
@@ -593,7 +631,8 @@
         "1440": "/assets/optimized/restaurant-interior-1440.webp"
       },
       "avifVariants": {},
-      "thumbnailSrc": "/assets/optimized/restaurant-interior-thumb.webp"
+      "thumbnailSrc": "/assets/optimized/restaurant-interior-thumb.webp",
+      "thumbnailAvifSrc": "/assets/optimized/restaurant-interior-thumb.avif"
     },
     {
       "id": "restaurant-garden",
@@ -611,7 +650,8 @@
         "1440": "/assets/optimized/restaurant-garden-1440.webp"
       },
       "avifVariants": {},
-      "thumbnailSrc": "/assets/optimized/restaurant-garden-thumb.webp"
+      "thumbnailSrc": "/assets/optimized/restaurant-garden-thumb.webp",
+      "thumbnailAvifSrc": "/assets/optimized/restaurant-garden-thumb.avif"
     },
     {
       "id": "restaurant-corner",
@@ -629,7 +669,8 @@
         "1440": "/assets/optimized/restaurant-corner-1440.webp"
       },
       "avifVariants": {},
-      "thumbnailSrc": "/assets/optimized/restaurant-corner-thumb.webp"
+      "thumbnailSrc": "/assets/optimized/restaurant-corner-thumb.webp",
+      "thumbnailAvifSrc": "/assets/optimized/restaurant-corner-thumb.avif"
     },
     {
       "id": "suite-room",
@@ -648,7 +689,8 @@
         "1440": "/assets/optimized/suite-room-1440.webp"
       },
       "avifVariants": {},
-      "thumbnailSrc": "/assets/optimized/suite-room-thumb.webp"
+      "thumbnailSrc": "/assets/optimized/suite-room-thumb.webp",
+      "thumbnailAvifSrc": "/assets/optimized/suite-room-thumb.avif"
     },
     {
       "id": "suite-room-window",
@@ -666,7 +708,8 @@
         "1440": "/assets/optimized/suite-room-window-1440.webp"
       },
       "avifVariants": {},
-      "thumbnailSrc": "/assets/optimized/suite-room-window-thumb.webp"
+      "thumbnailSrc": "/assets/optimized/suite-room-window-thumb.webp",
+      "thumbnailAvifSrc": "/assets/optimized/suite-room-window-thumb.avif"
     },
     {
       "id": "suite-room-interior",
@@ -684,7 +727,8 @@
         "1440": "/assets/optimized/suite-room-interior-1440.webp"
       },
       "avifVariants": {},
-      "thumbnailSrc": "/assets/optimized/suite-room-interior-thumb.webp"
+      "thumbnailSrc": "/assets/optimized/suite-room-interior-thumb.webp",
+      "thumbnailAvifSrc": "/assets/optimized/suite-room-interior-thumb.avif"
     },
     {
       "id": "suite-room-seating",
@@ -702,7 +746,8 @@
         "1440": "/assets/optimized/suite-room-seating-1440.webp"
       },
       "avifVariants": {},
-      "thumbnailSrc": "/assets/optimized/suite-room-seating-thumb.webp"
+      "thumbnailSrc": "/assets/optimized/suite-room-seating-thumb.webp",
+      "thumbnailAvifSrc": "/assets/optimized/suite-room-seating-thumb.avif"
     },
     {
       "id": "suite-room-detail",
@@ -720,7 +765,8 @@
         "1440": "/assets/optimized/suite-room-detail-1440.webp"
       },
       "avifVariants": {},
-      "thumbnailSrc": "/assets/optimized/suite-room-detail-thumb.webp"
+      "thumbnailSrc": "/assets/optimized/suite-room-detail-thumb.webp",
+      "thumbnailAvifSrc": "/assets/optimized/suite-room-detail-thumb.avif"
     },
     {
       "id": "suite-room-lounge",
@@ -738,7 +784,8 @@
         "1440": "/assets/optimized/suite-room-lounge-1440.webp"
       },
       "avifVariants": {},
-      "thumbnailSrc": "/assets/optimized/suite-room-lounge-thumb.webp"
+      "thumbnailSrc": "/assets/optimized/suite-room-lounge-thumb.webp",
+      "thumbnailAvifSrc": "/assets/optimized/suite-room-lounge-thumb.avif"
     },
     {
       "id": "suite-cottage",
@@ -756,7 +803,8 @@
         "1440": "/assets/optimized/suite-cottage-1440.webp"
       },
       "avifVariants": {},
-      "thumbnailSrc": "/assets/optimized/suite-cottage-thumb.webp"
+      "thumbnailSrc": "/assets/optimized/suite-cottage-thumb.webp",
+      "thumbnailAvifSrc": "/assets/optimized/suite-cottage-thumb.avif"
     }
   ]
 }

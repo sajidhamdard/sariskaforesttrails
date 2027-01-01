@@ -1,0 +1,30 @@
+{
+  "name": "sariska-forest-trails",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "lint": "eslint src scripts",
+    "typecheck": "tsc --noEmit",
+    "optimize:assets": "node scripts/optimize-images.ts",
+    "optimize:images": "node scripts/optimize-images.ts"
+  },
+  "dependencies": {
+    "lucide-react": "^1.98.0",
+    "next": "16.5.3",
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
+  },
+  "devDependencies": {
+    "@tailwindcss/turbopack": "4.3.3",
+    "@types/node": "^20",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "eslint": "^9.39.5",
+    "eslint-config-next": "16.5.3",
+    "sharp": "^0.35.6",
+    "tailwindcss": "4.3.3",
+    "typescript": "^5"
+  }
+}
